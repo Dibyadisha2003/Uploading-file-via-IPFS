@@ -1,0 +1,29 @@
+{
+  "name": "lab4-ipfs-basic",
+  "version": "1.0.0",
+  "description": "A simple file uploader to IPFS via Pinata using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "IPFS",
+    "Pinata",
+    "file-upload",
+    "nodejs",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-fileupload": "^1.5.2",
+    "form-data": "^4.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
